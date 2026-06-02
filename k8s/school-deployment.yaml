@@ -52,8 +52,8 @@ spec:
     spec:
       containers:
       - name: django
-        image: school-app:latest
-        imagePullPolicy: Never
+        image: mbattini/school-app:latest
+        imagePullPolicy: Always
         ports:
         - containerPort: 8000
 ---
